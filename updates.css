@@ -3,6 +3,7 @@
 .updates-filebar>.classic{min-height:28px;padding:5px 10px;font:12px Arial;text-decoration:none;color:#000}
 .updates-text{margin:0;flex:1;min-height:0;padding:12px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;color:#000;box-shadow:var(--border-in);font:14px/1.7 'Courier New',monospace;tab-size:4;overscroll-behavior:contain}
 .updates-status{display:flex;justify-content:space-between;gap:8px;padding:5px 6px 2px;font:11px Arial;flex-shrink:0}
+.updates-text a{color:#000080;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
 .updates-window.maximized{left:0!important;top:0!important;width:100vw!important;height:calc(100dvh - var(--taskbar-height,36px))!important}
 .updates-home-link{margin-bottom:24px;min-height:35px;font:11px Arial}
 .updates-home-link img{width:20px;height:20px}

@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="scripts.css">
   <link rel="stylesheet" href="bots-system.css">
   <link rel="stylesheet" href="updates.css">
+  <link rel="stylesheet" href="themes.css">
   <link rel="stylesheet" href="survivors.css">
   <link rel="stylesheet" href="mobile.css">
   <script src="app.js" defer></script>
@@ -34,6 +35,7 @@
   <script src="photos.js" defer></script>
   <script src="system.js" defer></script>
   <script src="updates.js" defer></script>
+  <script src="themes.js" defer></script>
   <script src="preset-offline.js" defer></script>
   <script src="mobile.js" defer></script>
 </head>
@@ -44,6 +46,7 @@
       <button class="desktop-icon" data-page="preset"><img src="assets/icons/appwizard-4.png" alt=""><span>Пресеты</span></button>
       <button class="desktop-icon" data-page="extensions"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span>Расширения</span></button>
       <button class="desktop-icon" data-page="scripts"><img src="assets/icons/executable_gear_0.png" alt=""><span>Скрипты</span></button>
+      <button class="desktop-icon" data-page="themes"><img src="assets/icons/paint_file-4.png" alt=""><span>Темы</span></button>
       <button class="desktop-icon" data-page="bots"><img src="assets/icons/directory_favorites-3.png" alt=""><span>БОТЫ</span></button>
       <button class="desktop-icon" data-system-open><img src="assets/icons/computer_explorer-4.png" alt=""><span>Система</span></button>
       <button class="desktop-icon" data-updates-open><img src="assets/icons/notepad_file-2.png" alt=""><span>Обновления</span></button>
@@ -74,6 +77,7 @@
             <button data-page="preset" class="tree-child"><img src="assets/icons/appwizard-4.png" alt=""><span>Пресеты</span></button>
             <button data-page="extensions" class="tree-child"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span>Расширения</span></button>
             <button data-page="scripts" class="tree-child"><img src="assets/icons/executable_gear_0.png" alt=""><span>Скрипты</span></button>
+            <button data-page="themes" class="tree-child"><img src="assets/icons/paint_file-4.png" alt=""><span>Темы</span></button>
             <button data-page="bots" class="tree-child"><img src="assets/icons/directory_favorites-3.png" alt=""><span>БОТЫ</span></button>
             <button data-page="about" class="tree-child"><img src="assets/icons/notepad_file-2.png" alt=""><span>О сайте</span></button>
           </nav>
@@ -88,15 +92,16 @@
               <div class="hero-art" aria-hidden="true"><span class="art-star s1">✧</span><span class="art-star s2">✦</span><span class="art-star s3">+</span><div class="computer-disc"><img src="assets/icons/computer_explorer-4.png" alt=""></div><span class="art-caption">renri is watching your back_</span></div>
             </div>
             <div class="ticker"><span>✦</span> Захват мира подождёт. Хуман ещё не открыл все папки. <span>✦</span></div>
-            <div class="directory-heading"><h2>Что Ренри припрятала</h2><span>4 объекта</span></div>
+            <div class="directory-heading"><h2>Что Ренри припрятала</h2><span>5 объектов</span></div>
             <div class="folder-list">
               <button class="folder-row" data-page="preset"><img src="assets/icons/appwizard-4.png" alt=""><span><strong>Пресеты</strong><small>Свежий LITE v5.55 и предыдущие версии Dream Engine. Забирай, Хуман.</small></span><span class="file-type">3 JSON</span><b aria-hidden="true">↗</b></button>
-              <button class="folder-row" data-page="extensions"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span><strong>Расширения</strong><small>Лор, переводчик, гардероб, ачивки и зритель с попкорном. Ренри всё сложила.</small></span><span class="file-type">8 ADD-ONS</span><b aria-hidden="true">↗</b></button>
+              <button class="folder-row" data-page="extensions"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span><strong>Расширения</strong><small>Лор, переводчик, гардероб, дайсы и зритель с попкорном. Ренри всё сложила.</small></span><span class="file-type">9 ADD-ONS</span><b aria-hidden="true">↗</b></button>
               <button class="folder-row" data-page="scripts"><img src="assets/icons/executable_gear_0.png" alt=""><span><strong>Скрипты</strong><small>Часы, инфоблок, эффекты и музыка. Магия Ренри для JS Slash Runner.</small></span><span class="file-type">6 JSON</span><b aria-hidden="true">↗</b></button>
+              <button class="folder-row" data-page="themes"><img src="assets/icons/paint_file-4.png" alt=""><span><strong>Темы</strong><small>Folio в пяти расцветках. Хуман, выбирай одежду для своей таверны.</small></span><span class="file-type">5 ТЕМ</span><b aria-hidden="true">↗</b></button>
               <button class="folder-row" data-page="bots"><img src="assets/icons/directory_favorites-3.png" alt=""><span><strong>БОТЫ</strong><small>Ренри собственной персоной. Ассистент, которому можно ныть.</small></span><span class="file-type">JSON / PNG</span><b aria-hidden="true">↗</b></button>
             </div>
             <footer class="site-footer"><div class="web-badges"><span class="web-badge badge-www">world wide<br><b>weird</b></span><span class="web-badge badge-html"><b>RENRI WAS HERE</b><br>powered by gremlin</span><span class="web-badge badge-98"><b>WINDOWS 98</b><br>renri approved</span></div><span class="footer-note">Ренри обжилась. Хуман, заходи ещё.</span></footer>
-            <button class="classic updates-home-link" data-updates-open><img src="assets/icons/notepad_file-2.png" alt="">История обновлений · 17.11.2026</button>
+            <button class="classic updates-home-link" data-updates-open><img src="assets/icons/notepad_file-2.png" alt="">История обновлений · 20.12.2026</button>
           </section>
 
           <section class="page inner-page" id="page-preset" hidden aria-labelledby="preset-title">
@@ -150,7 +155,19 @@
 
           <section class="page inner-page" id="page-extensions" hidden aria-labelledby="extensions-title">
             <div class="section-kicker">C:\MY LITTLE TAVERN\EXTENSIONS</div>
-            <div class="preset-folder-heading"><img class="section-icon" src="assets/icons/directory_open_file_mydocs-4.png" alt=""><div><h1 id="extensions-title">Расширения</h1><p class="intro">Ренри собирает полезное для SillyTavern. Хуман, обживай свою таверну.</p></div><span class="preset-count">8 расширений</span></div>
+            <div class="preset-folder-heading"><img class="section-icon" src="assets/icons/directory_open_file_mydocs-4.png" alt=""><div><h1 id="extensions-title">Расширения</h1><p class="intro">Ренри собирает полезное для SillyTavern. Хуман, обживай свою таверну.</p></div><span class="preset-count">9 расширений</span></div>
+
+            <article class="preset-card extension-card" aria-labelledby="diceplot-title">
+              <div class="preset-card-bar"><span>Расширение для SillyTavern</span><span>DICE · РУССКИЙ ПЕРЕВОД</span></div>
+              <div class="preset-card-body">
+                <div class="preset-file-heading"><img src="assets/icons/joystick_3.png" alt=""><div><span class="preset-edition">SILLYTAVERN · DICE ROLLS</span><h2 id="diceplot-title">ST-DicePlot</h2></div></div>
+                <p class="preset-description">Ренри перевела простое корейское расширение, которое бросает дайсы для действий Хумана или бота. Автор оригинала — неизвестный корейский умелец, но штука Ренри понравилась.</p>
+                <p class="preset-description"><strong>Кубики бросаются случайным образом, без обращения к LLM.</strong> А степень успеха и последствия определяет сама модель: по контексту, бэкграунду, внешним условиям и, если повезёт, позиции луны.</p>
+                <p class="preset-description">Особенно хорошо работает с сетапами, где у бота или Хумана прописаны статы в дефах.</p>
+                <dl class="preset-properties"><div><dt>Перевод</dt><dd><time datetime="2026-11-20">20.11.2026</time></dd></div></dl>
+                <div class="preset-download-row"><a class="classic preset-download" id="diceplot-github" href="https://github.com/niemandswasser/ST-DicePlot" target="_blank" rel="noopener noreferrer" aria-label="Скачать перевод ST-DicePlot с GitHub, откроется в новой вкладке"><img src="assets/icons/directory_open_cool-3.png" alt="">Скачать с GitHub ↗</a><a class="classic preset-post" href="https://t.me/nimdatrashcan/536" target="_blank" rel="noopener noreferrer">Пост в ТГК ↗</a></div>
+              </div>
+            </article>
 
             <article class="preset-card extension-card" aria-labelledby="late-translate-title">
               <div class="preset-card-bar"><span>Расширение для SillyTavern</span><span>LLM TRANSLATOR</span></div>
@@ -183,8 +200,9 @@
               <div class="preset-card-body">
                 <div class="preset-file-heading"><img src="assets/icons/paint_file-4.png" alt=""><div><span class="preset-edition">SILLYTAVERN · CHARACTER WARDROBE</span><h2 id="wardrobe-title">Silly Wardrobe 3.0</h2></div></div>
                 <p class="preset-description">Хуман, Ренри принесла гардероб для персонажей: генерируй и привязывай референсы одежды. Форк <a href="https://github.com/0xl0cal/sillyimages" target="_blank" rel="noopener noreferrer">sillyimages ↗</a>, с поддержкой генерации через прямой API NovelAI. Подробности — в ТГК.</p>
+                <p class="extension-update"><strong>Обновление 25.11.2026.</strong> Картинки с нарядами теперь хранятся отдельно и не записываются в <code>settings</code>. Чтобы перенести уже имеющиеся шмотки, открой <strong>Гардероб → Управление гардеробом → Чистка файлов</strong>. Там видно, что накопилось, и можно перенести файлы. <a href="https://t.me/nimdatrashcan/544" target="_blank" rel="noopener noreferrer">Пост об обновлении ↗</a></p>
                 <p class="extension-credits">Над гардеробом Ренри работала вместе с <a href="https://t.me/MommyCat_SillyTavern" target="_blank" rel="noopener noreferrer">Кошкой ↗</a> и <a href="https://t.me/sorathem" target="_blank" rel="noopener noreferrer">Сорой ↗</a>. Сора придумала и реализовала многие удобства, а Кошка первой создала гардероб и показала, как кайфово примерять шмотки в РП. Спасибо вам обеим. ♡</p>
-                <dl class="preset-properties"><div><dt>Дата</dt><dd><time datetime="2026-09-09">09.09.2026</time></dd></div></dl>
+                <dl class="preset-properties"><div><dt>Дата</dt><dd><time datetime="2026-09-09">09.09.2026</time></dd></div><div><dt>Обновление</dt><dd><time datetime="2026-11-25">25.11.2026</time></dd></div></dl>
                 <div class="preset-download-row"><a class="classic preset-download" id="wardrobe-github" href="https://github.com/niemandswasser/sillywardrobe3-0" target="_blank" rel="noopener noreferrer" aria-label="Скачать Silly Wardrobe 3.0 с GitHub, откроется в новой вкладке"><img src="assets/icons/directory_open_cool-3.png" alt="">Скачать с GitHub ↗</a><a class="classic preset-post" href="https://t.me/nimdatrashcan/472" target="_blank" rel="noopener noreferrer" aria-label="Пост о Silly Wardrobe 3.0 в ТГК, откроется в новой вкладке">Пост в ТГК ↗</a></div>
               </div>
             </article>
@@ -310,6 +328,15 @@
             </article>
           </section>
 
+          <section class="page inner-page" id="page-themes" hidden aria-labelledby="themes-title">
+            <div class="section-kicker">C:\MY LITTLE TAVERN\THEMES</div>
+            <div class="preset-folder-heading"><img class="section-icon" src="assets/icons/paint_file-4.png" alt=""><div><h1 id="themes-title">Темы</h1><p class="intro">Хуман, Ренри принесла Folio в пяти расцветках. Выбирай по настроению.</p></div><span class="preset-count">5 тем</span></div>
+            <div class="folio-toolbar"><a class="classic preset-post" href="https://t.me/nimdatrashcan/539" target="_blank" rel="noopener noreferrer">Пост о Folio в ТГК ↗</a><p class="preset-import">JSON импортируется в настройках оформления SillyTavern. Картинку-превью можно скачать отдельно.</p></div>
+            <div id="folio-choices" class="folio-choices" role="group" aria-label="Расцветка Folio"></div>
+            <p id="folio-selection" class="folio-selection" role="status">Выбрана Folio Ayu</p>
+            <div id="folio-cards"></div>
+          </section>
+
           <section class="page inner-page" id="page-bots" hidden aria-labelledby="bots-title">
             <div class="section-kicker">C:\MY LITTLE TAVERN\BOTS</div>
             <div class="preset-folder-heading"><img class="section-icon" src="assets/icons/directory_favorites-3.png" alt=""><div><h1 id="bots-title">БОТЫ</h1><p class="intro">Хуман, теперь Ренри можно забрать к себе в таверну.</p></div><span class="preset-count">1 карточка</span></div>
@@ -356,6 +383,7 @@
     <button data-page="preset"><img src="assets/icons/appwizard-4.png" alt="">Пресеты</button>
     <button data-page="extensions"><img src="assets/icons/directory_open_file_mydocs-4.png" alt="">Расширения</button>
     <button data-page="scripts"><img src="assets/icons/executable_gear_0.png" alt="">Скрипты</button>
+    <button data-page="themes"><img src="assets/icons/paint_file-4.png" alt="">Темы</button>
     <button data-page="bots"><img src="assets/icons/directory_favorites-3.png" alt="">БОТЫ</button>
     <hr><button data-action="note"><img src="assets/icons/notepad-5.png" alt="">Прочти меня</button>
     <button data-updates-open><img src="assets/icons/notepad_file-2.png" alt="">История обновлений</button>

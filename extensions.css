@@ -7,6 +7,7 @@
 .extension-card .preset-properties>div{grid-template-columns:140px minmax(0,1fr)}
 .extension-card .preset-download-row{margin-top:20px;margin-bottom:5px}
 .extension-copy{min-width:120px;min-height:35px}
+.extension-update{font:12px/1.8 Arial;color:#3b3b2e;padding:12px;margin:17px 0;background:#eeeedf;border:1px solid #c9c9b8}
 .extension-copy[data-copy-state="done"]{color:#005323}
 .extension-copy-announcement{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .extension-copy-manual{display:block;font-size:11px;line-height:1.7;padding:10px;margin-top:10px;background:#eeeedf;border:1px solid #c9c9b8}
