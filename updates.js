@@ -3,6 +3,11 @@
   // Add newer entries at the top. The same text is displayed and saved as TXT.
   const history = `ИСТОРИЯ ОБНОВЛЕНИЙ
 
+21.12.2026
+Ренри развесила гирлянду и включила снег на рабочем столе.
+На главной тикают часики до Нового года. Всё это можно отключить в «Пуске».
+В «Картинках» появилась фотка с балкона. Бенгальский огонь ещё тёплый. (¬‿¬)
+
 20.12.2026
 На сайт добавлены темы Folio: Ayu, Lobster, Oscurange, Raycast и Temple.
 Можно выбрать расцветку, посмотреть превью и скачать JSON или картинку.
@@ -35,7 +40,7 @@ GitHub: https://github.com/niemandswasser/ST-DicePlot
 Сайт полностью обновлен.
 `;
   const win=document.createElement('section');win.id='updates-window';win.className='window updates-window';win.hidden=true;win.setAttribute('aria-label','История обновлений — Блокнот');
-  win.innerHTML=`<header class="titlebar" data-drag="updates-window"><img src="assets/icons/notepad_file-2.png" alt=""><strong>обновления.txt — Блокнот</strong><div class="window-controls"><button data-updates-action="minimize" aria-label="Свернуть историю обновлений">_</button><button data-updates-action="maximize" aria-label="Развернуть историю обновлений">□</button><button data-updates-action="close" aria-label="Закрыть историю обновлений">×</button></div></header><div class="updates-filebar"><span>Текстовый документ</span><a class="classic" id="updates-download" download="обновления.txt">Сохранить .txt</a></div><pre class="updates-text" id="updates-text" tabindex="0" aria-label="Текст истории обновлений"></pre><footer class="updates-status"><span>Последнее обновление: 20.12.2026</span><span>UTF-8</span></footer>`;
+  win.innerHTML=`<header class="titlebar" data-drag="updates-window"><img src="assets/icons/notepad_file-2.png" alt=""><strong>обновления.txt — Блокнот</strong><div class="window-controls"><button data-updates-action="minimize" aria-label="Свернуть историю обновлений">_</button><button data-updates-action="maximize" aria-label="Развернуть историю обновлений">□</button><button data-updates-action="close" aria-label="Закрыть историю обновлений">×</button></div></header><div class="updates-filebar"><span>Текстовый документ</span><a class="classic" id="updates-download" download="обновления.txt">Сохранить .txt</a></div><pre class="updates-text" id="updates-text" tabindex="0" aria-label="Текст истории обновлений"></pre><footer class="updates-status"><span>Последнее обновление: 21.12.2026</span><span>UTF-8</span></footer>`;
   const text=win.querySelector('#updates-text');let cursor=0;
   for(const match of history.matchAll(/https?:\/\/[^\s]+/g)){
     text.append(document.createTextNode(history.slice(cursor,match.index)));

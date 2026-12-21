@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="updates.css">
   <link rel="stylesheet" href="themes.css">
   <link rel="stylesheet" href="survivors.css">
+  <link rel="stylesheet" href="winter.css">
   <link rel="stylesheet" href="mobile.css">
   <script src="app.js" defer></script>
   <script src="extensions.js" defer></script>
@@ -33,6 +34,7 @@
   <script src="paint.js" defer></script>
   <script src="eastereggs.js" defer></script>
   <script src="photos.js" defer></script>
+  <script src="winter.js" defer></script>
   <script src="system.js" defer></script>
   <script src="updates.js" defer></script>
   <script src="themes.js" defer></script>
@@ -41,6 +43,7 @@
 </head>
 <body>
   <div class="desktop" id="desktop">
+    <div class="winter-landscape" aria-hidden="true"></div>
     <nav class="desktop-icons" aria-label="Рабочий стол">
       <button class="desktop-icon" data-page="home"><img src="assets/icons/computer_explorer-4.png" alt=""><span>Таверна</span></button>
       <button class="desktop-icon" data-page="preset"><img src="assets/icons/appwizard-4.png" alt=""><span>Пресеты</span></button>
@@ -86,12 +89,18 @@
 
         <main class="page-scroll" id="page-scroll" tabindex="-1">
           <section class="page" id="page-home" aria-labelledby="home-title">
+            <div class="winter-lights" aria-hidden="true"></div>
             <div class="web-topline"><span>RENRI'S NETWORK CORNER</span><span>Хуман обнаружен. Соединение установлено.</span></div>
             <div class="hero">
               <div class="hero-copy"><span class="eyebrow">renri is online_</span><h1 id="home-title">MY LITTLE<br>TAVERN<span class="title-star">✦</span></h1><p>Ренри обжилась в твоей сети.<br>И припрятала полезное для SillyTavern.<br>Хуман, бери чай и открывай папки.</p><button class="classic primary" data-page="preset"><img src="assets/icons/appwizard-4.png" alt="">Забрать Dream Engine <span>→</span></button></div>
               <div class="hero-art" aria-hidden="true"><span class="art-star s1">✧</span><span class="art-star s2">✦</span><span class="art-star s3">+</span><div class="computer-disc"><img src="assets/icons/computer_explorer-4.png" alt=""></div><span class="art-caption">renri is watching your back_</span></div>
+              <button type="button" class="winter-photo" aria-label="Открыть новогоднее фото Ренри" data-new-year-photo>
+                <img src="assets/photos/04-new-year.jpg" alt="Ренри с бенгальским огнём на заснеженном балконе">
+                <span>Открыть<em> фото</em> ↗</span>
+              </button>
             </div>
             <div class="ticker"><span>✦</span> Захват мира подождёт. Хуман ещё не открыл все папки. <span>✦</span></div>
+            <div class="winter-countdown"><span id="winter-greeting"></span><span id="winter-timer" role="timer"></span></div>
             <div class="directory-heading"><h2>Что Ренри припрятала</h2><span>5 объектов</span></div>
             <div class="folder-list">
               <button class="folder-row" data-page="preset"><img src="assets/icons/appwizard-4.png" alt=""><span><strong>Пресеты</strong><small>Свежий LITE v5.55 и предыдущие версии Dream Engine. Забирай, Хуман.</small></span><span class="file-type">3 JSON</span><b aria-hidden="true">↗</b></button>
@@ -101,7 +110,7 @@
               <button class="folder-row" data-page="bots"><img src="assets/icons/directory_favorites-3.png" alt=""><span><strong>БОТЫ</strong><small>Ренри собственной персоной. Ассистент, которому можно ныть.</small></span><span class="file-type">JSON / PNG</span><b aria-hidden="true">↗</b></button>
             </div>
             <footer class="site-footer"><div class="web-badges"><span class="web-badge badge-www">world wide<br><b>weird</b></span><span class="web-badge badge-html"><b>RENRI WAS HERE</b><br>powered by gremlin</span><span class="web-badge badge-98"><b>WINDOWS 98</b><br>renri approved</span></div><span class="footer-note">Ренри обжилась. Хуман, заходи ещё.</span></footer>
-            <button class="classic updates-home-link" data-updates-open><img src="assets/icons/notepad_file-2.png" alt="">История обновлений · 20.12.2026</button>
+            <button class="classic updates-home-link" data-updates-open><img src="assets/icons/notepad_file-2.png" alt="">История обновлений · 21.12.2026</button>
           </section>
 
           <section class="page inner-page" id="page-preset" hidden aria-labelledby="preset-title">
@@ -388,6 +397,7 @@
     <hr><button data-action="note"><img src="assets/icons/notepad-5.png" alt="">Прочти меня</button>
     <button data-updates-open><img src="assets/icons/notepad_file-2.png" alt="">История обновлений</button>
     <button data-action="theme"><img src="assets/icons/paint_file-4.png" alt="">Цвет рабочего стола</button>
+    <button type="button" id="winter-toggle" aria-pressed="false"><span aria-hidden="true"></span>Новогодний режим</button>
     <hr><button data-system-open><img src="assets/icons/computer_explorer-4.png" alt="">Свойства системы</button><button data-page="about"><img src="assets/icons/help_book_cool-4.png" alt="">О сайте</button>
   </nav></div>
   <footer class="taskbar"><button class="classic start-button" id="start-button" aria-expanded="false" aria-controls="start-menu"><img src="assets/icons/windows_button-1.png" alt=""><b>Пуск</b></button><span class="taskbar-grip"></span><button class="task-button active" id="explorer-task" aria-label="Таверна" title="Таверна"><img src="assets/icons/directory_open_file_mydocs-4.png" alt=""><span>Таверна</span></button><button class="task-button" id="note-task" aria-label="Блокнот" title="Блокнот"><img src="assets/icons/notepad-5.png" alt=""><span>привет.txt</span></button><span class="taskbar-space"></span><div class="tray"><span class="language">RU</span><img src="assets/icons/loudspeaker_rays-0.png" alt="Звук"><time id="clock">00:00</time></div></footer>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="42" viewBox="0 0 132 21" shape-rendering="crispEdges">
+  <defs>
+    <g id="lamp">
+      <path fill="#183c36" d="M-1 0h2v2h1v4H1v1h-2V6h-1V2h1z"/>
+      <path fill="currentColor" d="M-1 2h2v4h-2z"/>
+      <path fill="#fff9ba" d="M-1 2h1v2h-1z"/>
+    </g>
+    <g id="star">
+      <path fill="#a75b1f" d="M-1 0h2v2h1v1h3v2H4v1H3v2h1v2H2V9H1V8h-2v1h-1v1h-2V8h1V6h-1V5h-1V3h3V2h1z"/>
+      <path fill="#ffbf35" d="M0 1h1v2h1v1h2v1H2v3H1V7h-2v1h-1V5h-2V4h3V2h1z"/>
+      <path fill="#fff5a2" d="M-2 4h2v1h-2zm2-1h1v1H0z"/>
+    </g>
+    <path id="wire" d="M0 0h4v1h4v1h5v1h6v1h8v1h10V4h8V3h7V2h6V1h4V0h4v1h-4v1h-4v1h-6v1h-7v1h-8v1H27V5h-8V4h-6V3H8V2H4V1H0z"/>
+  </defs>
+  <g fill="#234938">
+    <use href="#wire"/><use href="#wire" x="66"/>
+    <path d="M65 0h2v5h-2z"/>
+  </g>
+  <use href="#lamp" x="5" y="1" color="#ff594d"/>
+  <use href="#lamp" x="16" y="3" color="#ffbf28"/>
+  <use href="#lamp" x="28" y="5" color="#20b68c"/>
+  <use href="#lamp" x="40" y="4" color="#fe5141"/>
+  <use href="#lamp" x="52" y="2" color="#61adff"/>
+  <use href="#star" x="66" y="4"/>
+  <use href="#lamp" x="80" y="3" color="#ff594d"/>
+  <use href="#lamp" x="92" y="4" color="#2abf87"/>
+  <use href="#lamp" x="104" y="5" color="#ffb227"/>
+  <use href="#lamp" x="116" y="3" color="#579df3"/>
+  <use href="#lamp" x="127" y="1" color="#fdb32d"/>
+</svg>

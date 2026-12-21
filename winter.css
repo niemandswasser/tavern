@@ -1,0 +1,74 @@
+.winter-landscape,.winter-lights,.winter-photo,.winter-countdown{display:none}
+#winter-toggle>span{display:grid;place-items:center;width:30px;height:30px}
+#winter-toggle>span::after{content:'';display:grid;place-items:center;background:white;color:black;box-shadow:var(--border-in);width:17px;height:17px;font:bold 14px Arial}
+#winter-toggle[aria-pressed=true]>span::after{content:'✓'}
+
+/* Snow and the treeline sit behind every shortcut and window. */
+.winter .winter-landscape{
+  display:block;position:absolute;inset:0 0 var(--taskbar-height,28px);
+  overflow:hidden;pointer-events:none;background:url(assets/winter-trees.svg) repeat-x bottom right
+}
+.winter-landscape::before,.winter-landscape::after{
+  content:'';position:absolute;inset:-240px -60px 0;
+  background:url(assets/snow.svg) repeat;
+  animation:winter-drift 17s linear infinite
+}
+.winter-landscape::after{background-size:311px 240px;background-position:93px 56px;opacity:.65;animation-duration:28s;animation-delay:-14s}
+@keyframes winter-drift{0%{transform:translate(0,0)}50%{transform:translate(44px,120px)}100%{transform:translate(0,240px)}}
+
+.winter #page-home{container-type:inline-size}
+.winter .web-topline,.winter .hero-art,.winter .ticker{display:none}
+.winter .winter-lights{display:block;height:34px;background:url(assets/garland.svg) repeat-x center top}
+.winter .hero{padding-block:14px 21px;overflow:visible}
+.winter .hero h1{color:#124838}
+.winter .hero .title-star{color:#ae2725}
+.winter .eyebrow{color:#9e2522}
+.winter .winter-photo{
+  display:block;position:relative;flex:none;width:clamp(152px,29cqw,208px);
+  margin:4px 7% 3px 0;padding:7px 7px 0;
+  background:#fffefa;border:1px solid #aa9d82;box-shadow:3px 4px #4736242b;
+  transform:rotate(4deg);font:italic bold 14px Georgia,serif;color:#8e2021
+}
+.winter-photo img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 33%;image-rendering:auto}
+.winter-photo span{display:block;line-height:30px;white-space:nowrap}
+.winter-photo::before{
+  content:'';position:absolute;top:-9px;left:30%;width:40%;height:18px;transform:rotate(-9deg);
+  background:repeating-linear-gradient(130deg,#a82721 0 6px,#fff0cf 6px 10px,#a82721 10px 12px,#fff0cf 12px 17px);
+  border:1px solid #79231f30;opacity:.92
+}
+.winter-photo::after{
+  content:'';position:absolute;left:-42px;top:20%;width:10px;height:10px;
+  background:#d89b16;clip-path:polygon(40% 0,60% 0,60% 40%,100% 40%,100% 60%,60% 60%,60% 100%,40% 100%,40% 60%,0 60%,0 40%,40% 40%)
+}
+.winter .winter-photo:is(:hover,:focus-visible){transform:rotate(1deg);box-shadow:4px 5px #47362440;outline-offset:3px}
+.winter .winter-photo:active{transform:translateY(2px)}
+.winter .winter-countdown{
+  display:flex;gap:14px;align-items:center;justify-content:center;text-align:center;
+  padding:7px 5px;background:#e8f1e4;color:#164934;
+  border-block:1px solid #9db8a8;font:bold 14px/1.35 Georgia,serif
+}
+.winter-countdown::before,.winter-countdown::after{content:'✦';color:#aa2625;font:17px Georgia}
+#winter-timer{white-space:nowrap;background:#123933;box-shadow:var(--border-in);padding:5px 10px;color:#ffe794;font:bold 15px/1.3 'Courier New',monospace}
+@container (max-width:500px){
+  .winter .winter-lights{height:28px;background-size:210px auto}
+  .winter .hero{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0;min-height:0;padding:18px 0 20px}
+  .winter .hero .hero-copy{display:contents}
+  .winter .hero .eyebrow{align-self:end}
+  .winter .hero h1{align-self:start;margin:5px 0 0;font-size:clamp(17px,6.8cqw,26px)}
+  .winter .hero .title-star,.winter .winter-photo::after{display:none}
+  .winter .hero-copy p,.winter .hero .primary{grid-column:1/-1;justify-self:start}
+  .winter .hero-copy p{margin:14px 0}
+  .winter .winter-photo{grid-area:1/2/3/3;width:clamp(94px,35cqw,140px);padding:4px 4px 0;margin:0 6px 0 0;font-size:11px}
+  .winter-photo::before{height:12px;top:-6px}
+  .winter-photo span{line-height:22px}
+  .winter-photo em{display:none}
+  .winter .winter-countdown{gap:7px;font-size:13px}
+  .winter #winter-timer{font-size:13px;padding:5px 7px}
+}
+@container (max-width:340px){
+  .winter .winter-countdown::before,.winter .winter-countdown::after{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .winter-landscape::before,.winter-landscape::after{animation:none}
+  .winter .winter-photo:hover{transform:rotate(4deg)}
+}

@@ -5,3 +5,33 @@
 @media(max-width:800px){.photos-folder,.photo-viewer{top:91px;left:7px;width:calc(100vw - 14px);max-width:calc(100vw - 14px);max-height:calc(100dvh - 133px)}.photos-folder{height:min(430px,calc(100dvh - 133px))}.photo-viewer{height:calc(100dvh - 133px)}.photo-toolbar{flex-wrap:wrap;gap:5px;min-height:42px}.photo-toolbar .classic{min-height:30px}.photos-menubar summary{padding:6px}.photo-caption{padding:8px}.photo-toolbar #photo-number{min-width:34px}.photo-toolbar-divider{height:24px}.photo-toolbar select{height:28px}.photo-original-link{min-height:32px}.photo-caption>a{font-size:10px}.photos-status{font-size:10px}}
 @media(max-width:580px){.photos-folder-sidebar{display:none}.photo-thumb-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 12px;gap:13px 10px}.photo-thumb-frame{height:100px}.photo-thumb{font-size:10px;padding:6px 4px}.photos-folder{height:440px}.photos-folder-address{font-size:10px;gap:5px}.photo-toolbar{padding:5px;gap:4px}.photo-toolbar .classic{padding:3px 6px;font-size:10px}.photo-toolbar .photo-zoom-button{font-size:16px;width:24px}.photo-toolbar .classic:first-child,.photo-toolbar .classic:nth-child(3){width:29px}.photo-toolbar select{min-width:73px;font-size:10px;padding:4px}.photo-toolbar-divider{margin:0 2px}.photo-toolbar .photo-slideshow{margin-left:0}.photo-caption{display:flex;align-items:flex-start;flex-direction:column;gap:3px;font-size:10px}.photo-caption strong{font-size:11px}.photo-caption>a{margin-top:3px}.photo-viewport{padding:7px}.photos-status>span{padding-left:5px;padding-right:5px}.taskbar:has(.gallery-task:not([hidden])) .task-button{flex:0 1 26px;width:26px;min-width:0;padding:2px;gap:0;justify-content:center}.taskbar:has(.gallery-task:not([hidden])) .task-button>span{display:none}.taskbar:has(.gallery-task:not([hidden])) .task-button>img{width:16px;height:16px;flex-shrink:0}.desktop-icons .desktop-icon{min-width:0;flex:1 1 0}}
 @media(max-width:360px){.photo-thumb-grid{padding:10px 7px;gap:10px 5px}.photo-thumb-frame{height:82px}.photo-thumb{font-size:9px}.photo-toolbar{gap:3px}.photo-toolbar .classic{padding-left:5px;padding-right:5px}.photo-toolbar-divider{display:none}.photo-toolbar .photo-fit{padding-left:7px;padding-right:7px}.photo-toolbar .photo-slideshow{margin-left:auto;min-width:79px}.photos-status{font-size:9px}.photo-toolbar select{min-width:69px}.taskbar:has(.gallery-task:not([hidden])){gap:1px}.taskbar:has(.gallery-task:not([hidden])) .task-button{flex-basis:22px;width:22px;padding:1px}.taskbar:has(.gallery-task:not([hidden])) .task-button>img{width:14px;height:14px}.taskbar:has(.gallery-task:not([hidden])) .start-button{padding-left:3px;padding-right:3px}}
+/* Keep all four thumbnails together in the folder. */
+@media(min-width:581px){
+  #photos-folder .photo-thumb-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.photo-sparkler{
+  position:absolute;left:18%;top:42%;transform:translate(-50%,-50%);
+  width:clamp(44px,17%,160px);aspect-ratio:1;border:0;background:none;padding:0;
+  border-radius:50%;cursor:pointer;touch-action:manipulation
+}
+.photo-sparkler::after{
+  content:'';position:absolute;inset:23%;background:#fffceb;
+  clip-path:polygon(47% 0,58% 40%,100% 50%,58% 58%,51% 100%,42% 60%,0 50%,40% 42%)
+}
+.photo-sparkler:is(:hover,:focus-visible){outline:1px dashed #fff8ac;outline-offset:-2px;box-shadow:0 0 15px #ffd86a80}
+.photo-fireworks{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.photo-fireworks i{
+  position:absolute;opacity:0;width:4px;height:4px;background:currentColor;color:#fff592;
+  box-shadow:0 0 5px 1px currentColor;animation:photo-spark 940ms ease-out var(--delay)
+}
+.photo-fireworks i:nth-child(3n){color:#ff8061}
+.photo-fireworks i:nth-child(3n+1){color:#fff}
+@keyframes photo-spark{
+  0%{opacity:1;transform:rotate(var(--angle)) translateY(3px) scale(1.25)}
+  55%{opacity:1}
+  100%{opacity:0;transform:translateY(17px) rotate(var(--angle)) translateY(var(--reach)) scale(.5)}
+}
+@media(prefers-reduced-motion:no-preference){
+  .photo-sparkler::after{animation:photo-twinkle 2.4s ease-in-out infinite}
+  @keyframes photo-twinkle{0%,100%{transform:scale(.45);opacity:.2}50%{transform:scale(1.2);opacity:1}}
+}
